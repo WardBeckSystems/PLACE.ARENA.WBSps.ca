@@ -2,23 +2,27 @@
 
 The ARENA: a place to mix in the round; the angle round the centre is where a position is heard from.
 
-## Automated
+## Automated test
 
-From the XTM ([XTM.WBSps.ca](https://github.com/WardBeckSystems/XTM.WBSps.ca), where this repo is a submodule):
+Run this command in the XTM ([XTM.WBSps.ca](https://github.com/WardBeckSystems/XTM.WBSps.ca), where this repo is a
+submodule):
 
 ```sh
 node tools/module-test.mjs PLACE.ARENA.WBSps.ca
 ```
 
-It runs what [test/module-test.json](test/module-test.json) lists:
+The command uses [test/module-test.json](test/module-test.json). It checks these items:
 
-- links: every link in this repo's Markdown and HTML resolves, files tracked by git, `#anchors` on their headings
-- browser: the XTM built and opened headless, PLACEMENT → ARENA pressed: at least 3 modules; M456, M456B, M477 shown; no part spilling out of a module, no script error
-- api (when the Tap answers on :8467, GET only): `/api/arena` answers 200 JSON with the listed keys
+| Check | What it checks |
+|---|---|
+| Links | Each link in the Markdown and HTML of this repo goes to a file that git tracks, and each `#anchor` goes to a heading. |
+| The XTM, headless, on PLACEMENT → ARENA | Min. 3 modules. M456, M456B and M477 show. No part is outside its module. No script error. |
+| `GET /api/arena` (only when the Tap answers on :8467) | Status 200, JSON with the keys `venue`, `pick`, `positions` and `master` |
 
-Exit 0: every part passed or was skipped. A failure says why under the summary table; the screenshot is in the scratch folder.
+Exit 0: each check passed or was skipped. On a failure, the reason is below the summary table. The screenshot is in
+the scratch folder.
 
-## By hand
+## Test by hand
 
 Start the Audio Tap (`http://localhost:8467`) and open the XTM.
 
@@ -28,7 +32,10 @@ Start the Audio Tap (`http://localhost:8467`) and open the XTM.
 4. Drag its top (or turn the wheel over it): flat is OFF, taller is louder, up to +10 dB.
 5. M477 FORMAT 2.0 / 4.0 / 5.1: the mix changes width; the VU and MASTER LEVEL follow.
 
+Last test by hand: not recorded.
+
 ## Links
 
-[.github/workflows/links.yml](.github/workflows/links.yml) checks every Markdown link on each push, pull request and weekly
-(two at a time; a 429 counts as fine). Outside links from here: add `--external` to the command above.
+[.github/workflows/links.yml](.github/workflows/links.yml) checks each Markdown link on each push, each pull request
+and each week (two at a time; a 429 counts as a pass). To check outside links too, add `--external` to the command
+above.
