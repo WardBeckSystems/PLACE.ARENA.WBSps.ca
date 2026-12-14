@@ -17,10 +17,10 @@
  * Why a separate file: each place is its own module repo. Used by: src/app.ts (ArenaView).
  */
 
-import { PlaceView } from '../../src/modules/venue/view';
-import type { Place, V3, Draw } from '../../src/modules/venue/set';
-import { textPic } from '../../src/modules/venue/glow-pics';
-import type { Format } from '../../src/modules/venue/client';
+import { PlaceView } from '../../../../src/modules/venue/view';
+import type { Place, V3, Draw } from '../../../../src/modules/venue/set';
+import { textPic } from '../../../../src/modules/venue/glow-pics';
+import type { Format } from '../../../../src/modules/venue/client';
 
 /** The radius of the floor, and the position of its centre, metres. */
 const R = 6, ZC = 7;
