@@ -26,7 +26,7 @@ the scratch folder.
 
 Start the Audio Tap (`http://localhost:8467`) and open the XTM.
 
-1. Open PLACEMENT → ARENA. The rack shows the place (M456, eight wide), the POSITION picked (M456B) and the MASTER (M477).
+1. Open PLACEMENT → ARENA. The bucket shows the place (M456, eight wide), the POSITION picked (M456B) and the MASTER (M477).
 2. Click a column: the M456B shows its name and source; BACK / NEXT step through the sixteen positions.
 3. Drag the column across the floor: its pan follows (watch the M477 VU and the meters as it moves).
 4. Drag its top (or turn the wheel over it): flat is OFF, taller is louder, up to +10 dB.
