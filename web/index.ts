@@ -43,14 +43,14 @@ const AZIMUTHS: Record<Format, [string, number, number][]> = {
 
 /** The ARENA place: its shape, home positions, pan law, speakers and floor. Why: the venue kit draws and pans from it. */
 export const ARENA: Place = {
-  key: 'arena', name: 'ARENA', camY: 11, z0: 12, hmax: 2.6, r: 0.36, format0: '5.1',
+  key: 'arena', name: 'ARENA', cameraHeight: 11, cameraDepth: 12, hmax: 2.6, radius: 0.36, format0: '5.1',
   fit: [[-RADIUS * 1.5, 0, CENTRE_DEPTH], [RADIUS * 1.5, 0, CENTRE_DEPTH], [0, 4.5, CENTRE_DEPTH + RADIUS * 1.5], [0, -0.3, CENTRE_DEPTH - RADIUS * 1.5]],
   home: (positionIndex) => (positionIndex < 6 ? ring(positionIndex, 6, 0.4, 0) : ring(positionIndex - 6, 10, 0.8, 0.05)),
   clamp: (panAcross, panDepth) => { const distance = Math.hypot(panAcross, panDepth); return distance > 1 ? [panAcross / distance, panDepth / distance] : [panAcross, panDepth]; },
   toWorld: (panAcross, panDepth) => [panAcross * RADIUS, CENTRE_DEPTH + panDepth * RADIUS],
   fromWorld: (worldAcross, worldDepth) => [worldAcross / RADIUS, (worldDepth - CENTRE_DEPTH) / RADIUS],
   speakers: (format) => AZIMUTHS[format].map(([speakerName, azimuth, channel]) => { const angle = (azimuth * Math.PI) / 180; return [speakerName, Math.sin(angle) * RADIUS * 1.3, 3.2, CENTRE_DEPTH + Math.cos(angle) * RADIUS * 1.3, channel]; }),
-  drawFloor: ({ g: context, poly: polygon, P: project, c: colours, font, dpr: devicePixelRatio, ppm: pixelsPerMetre }: Draw) => {
+  drawFloor: ({ context: context, polygon: polygon, project: project, colours: colours, font, pixelRatio: devicePixelRatio, ppm: pixelsPerMetre }: Draw) => {
     // The seats that rise around the rail, from the top row down.
     for (let row = 4; row >= 1; row--) polygon(circle(1.06 + 0.11 * row, 0.55 * row), row % 2 ? colours.seat : colours.edge);
     polygon(circle(1.06, 0.35), colours.edge);
