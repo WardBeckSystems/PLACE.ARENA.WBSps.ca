@@ -19,7 +19,7 @@
 
 import { PlaceView } from '../../../../src/modules/venue/view';
 import type { Place, V3, Draw } from '../../../../src/modules/venue/set';
-import { textPic } from '../../../../src/modules/venue/glow-pics';
+import { textPicture } from '../../../../src/modules/venue/glow-pics';
 import type { Format } from '../../../../src/modules/venue/client';
 
 /** The radius of the floor, and the position of its centre, metres. */
@@ -69,7 +69,7 @@ export const ARENA: Place = {
     context.beginPath(); context.moveTo(noseAcross, noseDown); context.lineTo(headAcross - headRadius * 0.5, headDown - headRadius * 0.1); context.lineTo(headAcross + headRadius * 0.5, headDown - headRadius * 0.1); context.closePath(); context.fill();
     const [frontAcross, frontDown] = project([0, 0.4, CENTRE_DEPTH + RADIUS * 1.06]);
     // A picture (#106): while the camera moves the floor is drawn on the set's canvas, where a text restyles the page.
-    textPic(context, 'FRONT', frontAcross, frontDown, font(0.5 * pixelsPerMetre(CENTRE_DEPTH + RADIUS)), colours.ink, 'bottom');
+    textPicture(context, 'FRONT', frontAcross, frontDown, font(0.5 * pixelsPerMetre(CENTRE_DEPTH + RADIUS)), colours.ink, 'bottom');
   },
 };
 
