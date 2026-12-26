@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "interfaceVersion": 1,
+  "path": "Placements.WBSps.ca/Places/PLACE.ARENA.WBSps.ca",
+  "shell": {
+    "repository": "https://github.com/WardBeckSystems/XTM.WBSps.ca.git",
+    "commit": "a9f051b65b3c317d087279e534c4ec13c90a34f0"
+  },
+  "takes": {
+    "shell": [
+      "src/modules/venue/client",
+      "src/modules/venue/glow-pics",
+      "src/modules/venue/set",
+      "src/modules/venue/view"
+    ],
+    "otherModules": [],
+    "packages": [],
+    "audioTapWorkspace": [],
+    "gitCrates": [],
+    "outside": []
+  },
+  "selfContained": true,
+  "notYet": []
+}
