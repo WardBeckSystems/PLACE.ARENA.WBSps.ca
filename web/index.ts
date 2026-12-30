@@ -9,7 +9,7 @@
  *                             own direction.
  *   how tall it stands        How loud (flat = OFF … +10 decibels).
  *
- * The TAP mixes (SUB MODULE - PLACE.STAGE.WBSps.ca/rust/venues, /api/arena) to wbs-arena-mix. The rack, the faces and the hand are
+ * The TAP mixes (SUB MODULE - ENGINE.PLACE.WBSps.ca/rust/venues, /api/arena) to wbs-arena-mix. The rack, the faces and the hand are
  * the venue kit (src/modules/venue). This file is the place: its shape and its floor.
  *
  * Why: the user asked for it (user, 2026-12-06: "like stage I would like arena").
