@@ -47,10 +47,12 @@ The direction from the centre to a column is the direction that you hear. The di
 | 5 | **OUTPUTS** | Shows or hides the loudspeakers and their zones. |
 | 6 | **INTERCOM** | Shows or hides the intercom panels and the headsets. |
 | 7 | **TURRETS** | Shows or hides the announcer turrets. |
-| 8 | **LABELS** | Shows or hides the names on the map. |
-| 9 | **ARROWS** | Shows or hides the arrows from a name to its item. |
-| 10 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
-| 11 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
+| 8 | **PERFORMERS** | Shows or hides the performers that the AIR SPACE has in this venue, with their frequencies. |
+| 9 | **ANTENNA** | Shows or hides the antennas that the AIR SPACE has in this venue. |
+| 10 | **LABELS** | Shows or hides the names on the map. |
+| 11 | **ARROWS** | Shows or hides the arrows from a name to its item. |
+| 12 | **Bank keys 1-24 to 121-128** | Select which channels of the console show, 24 at a time. The 16 positions of the place are in 1-24. |
+| 13 | **DEMO screw** | The bottom screw. It moves all meters with a pretended event, to test the screen. No sound goes out. |
 
 #### How to put the applause all around the listener
 
